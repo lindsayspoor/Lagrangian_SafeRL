@@ -5,7 +5,7 @@
 
 This repo provides an open-source codebase to get started with running experiments as shown in our paper and for getting started with your own empirical analysis of Lagrangian multiplier behavior in Safe RL.
 
-**Paper:** *Towards a Practical Understanding of Lagrangian Methods in Safe Reinforcement Learning*
+**Paper:** *Towards a Practical Understanding of Lagrangian Methods in Safe Reinforcement Learning*, accepted at ICAART 2027
 **Authors:** L. Spoor, Á. Serra-Gómez, A. Plaat, T. Moerland
 **arXiv:** https://arxiv.org/pdf/2510.17564
 **Corresponding author:** l.j.spoor@liacs.leidenuniv.nl
